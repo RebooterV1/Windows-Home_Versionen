@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Windows Heim-Versionen</title>
+
+</head>
+<body>
+    <header>
+    <h1><u>Windows Heim-Versionen</u></h1>
+    <p>
+        Damit sind gemeint alle Windows versionen für den Privatgebrauch
+    </p>
+    </header>
+    <main>
+        <section>
+    <table border="1">
+    <thead>
+    <tr>
+        <th><b><h2>Version</h2></b></th>
+        <th><b><h2>Erscheinungsdatum</h2></b></th>
+        <th><b><h2>Besonderheiten</h2></b></th>
+        <th><b><h2>Mindestanforderungen</h2></b></th>
+  
+    </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><b>Windows 1.0</b></td>
+            <td>20. November 1985</td>
+            <td>Erste grafische Oberfläche (Start mit Befehl win), Fenster nur Nebeneinander(Kein überlappen)</td>
+            <td>Prozessor: intel 8088, RAM: 256 KB, Speicher: 1-2 MB, Vorinstaliertes Betriebsystem: MS-DOS 2.0</td>
+        </tr>
+        <tr>
+            <td><b>Windows 2.0</b></td>
+            <td>9. Dezember 1987</td>
+            <td>Start mit Befehl win, Erstmals überlappende Fenster, Erste Desktop-Icons</td>
+            <td>Prozessor: Intel 8088/80286, RAM: 512 KB, Speicher:2-3 MB, Vorinstaliertes Betriebsystem: MS-DOS 3.0</td>
+            
+        </tr>
+        <tr>
+            <td><b>Windows 2.1</b></td>
+            <td>27. Mai 1988</td>
+            <td>Start mit Befehl win, Bessere nutzung des Arbeitsspeichers</td>
+            <td>Prozessor: Intel 80286, RAM: 512 KB, Speicher: 5 MB, Vorinstaliertes Betriebsystem: MS-DOS 3.0</td>
+            
+        </tr>
+        <tr>
+            <td><b>Windows 3.0</b></td>
+            <td>22. Mai 1990</td>
+            <td>Start mit Befehl win, 16-Farben-Grafik, Neuer Programm-Manager</td>
+            <td>Prozessor: Intel 8086/80286, RAM: 640 KB, Speicher: 6,5 MB, Vorinstaliertes Betriebsystem: MS-DOS 3.1</td>
+        
+        </tr>
+        <tr>
+            <td><b>Windows 3.1</b></td>
+            <td>6. April 1992</td>
+            <td>Start mit Befehl win, Skalierbare Schriften (TrueType), Multimedia-Integration, Drag & Drop</td>
+            <td>Prozessor: Intel 80286, RAM: 1 MB, Speicher: 10 MB, Vorinstaliertes Betriebsystem: MS-DOS 3.1</td>
+        </tr>
+        <tr>
+            <td><b>Windows 3.11</b></td>
+            <td>31. Dezember 1993</td>
+            <td>Letzte Version mit dem Start Befehl win, Stabiler & zuverlässiger, Bessere Hardwere-Unterstützung</td>
+            <td>Prozessor: Intel 80386SX, RAM: 2 MB, Speicher: 10 MB, Vorinstaliertes Betriebsystem: MS-DOS 3.1 </td>
+            
+        </tr>
+        <tr>
+            <td><b>Windows 95</b></td>
+            <td>24. August 1995</td>
+            <td>Erstmals direkter Start in einer grafischen Oberfläche, Erste Taskleiste & Startmenü, Windows-Explorer, 32-Bit-Technik & Internet </td>
+            <td>Prozessor: Intel 80386DX, RAM: 4 MB, Speicher: 50 MB</td>
+            
+        </tr>
+        <tr>
+            <td><b>Windows 98</b></td>
+            <td>25. Juni 1998</td>
+            <td>Bessere USB-Unterstützung, Internet-Integration, Besseres Multimedia</td>
+            <td>Prozessor: Intel 486DX2, RAM: 16 MB, Speicher: 195 MB</td>
+            
+        </tr>
+        <tr>
+            <td><b>Windows 98 Second Edition</b></td>
+            <td>5. Mai 1999</td>
+            <td>Bessere Hardwere- & USB-Untersützung, Stabiler & zuverlässiger, Gemeinsame Nutzung der Internetleitung</td>
+            <td>Prozessor: Intel 486DX2, RAM: 16 MB, Speicher: 200 MB</td>
+            
+        </tr>
+        <tr>
+            <td><b>Windows ME</b></td>
+            <td>14. September 2000</td>
+            <td>Systemwiederherstellung, Mehr Multimedia, Automatische Updates, USB-Stick- Verwendung ohne Treiber, Kein MS-DOS-Modus mehr beim Start</td>
+            <td>Prozessor: Pentium(150 MHz), RAM: 32 MB, Speicher: 320 MB</td>
+            
+        </tr>
+        <tr>
+            <td><b>Windows XP Home Edition</b></td>
+            <td>25. Oktober 2001</td>
+            <td>Extrem stabil (Kein MS-DOS mehr sondern neues NT-Betriebsystem), Neues buntes Design, Schnelle Benutzerkonten, Sehr gute Plug-&-Play-Unterstützung, Eingebaute Firewall, Pflicht-Freischaltung von Win XP</td>
+            <td>Prozessor: Pentium(233 MHz), RAM: 64 MB, Speicher: 1,5 GB</td>
+            
+        </tr>
+        <tr>
+            <td><b>Windows XP Media Center Edition</b></td>
+            <td>29. Oktober 2002</td>
+            <td>PC als Multimedia Zentrale für TVs, Fernbedienung-Steuerung, TV-Aufnahmen & Timeshift, Zentrale Verwaltung von Medien, Nur als Vorinstalliertes System kaufbar</td>
+            <td>Prozessor: Pentium 4/Athlon(1,6 GHz), RAM: 256 MB, Speicher: 2 GB</td>
+            
+        </tr>
+        <tr>
+            <td><b>Windows XP Starter</b></td>
+            <td>11. August 2004</td>
+            <td>Günstige Einsteiger-Version, Starke Einschränkung (Maximal konnte man nur 3 Programme zeitgleich nutzen), Begrenzte Bildschirmauflösung, Keine lokale Netzwerkfunktion</td>
+            <td>Prozessor: Pentium/Celeron(233 MHz), RAM: 64 MB, Speicher: 1,5 GB</td>
+            
+        </tr>
+        <tr>
+            <td><b>Windows Vista Starter</b></td>
+            <td>30. Januar 2007</td>
+            <td>Stark eingeschränkte Billig-Version (Maximal 3 Programme Zeitgleich nutzbar), Hardwerebremse, Kein Multimedia, Minimales Standarddesign ohne Aero-Glas-Design</td>
+            <td>Prozessor: 800 MHz CPU (32-Bit), RAM: 512 MB, Speicher: 20 GB</td>
+            
+        </tr>
+        <tr>
+            <td><b>Windows Vista Home Basic</b></td>
+            <td>30. Januar 2007</td>
+            <td>Günstige Einsteiger-Version, Minimales Standerddesign ohne Aero-Glas, Neue Sicherheitsfunktionen, Sofortsuche, Seitenleiste, Kein Windows Media Center</td>
+            <td>Prozessor: 800 MHz CPU, RAM: 512 MB, Speicher: 20 GB</td>
+            
+        </tr>
+        <tr>
+            <td><b>Windows Vista Home Premium</td>
+            <td>30. Januar 2007</td>
+            <td>Neues Aero-Glas Design, Integriertes Windows Media Center, Stift & Touchscreen-Support, Alle Sicherheits- & Suchfunktionen</td>
+            <td>Prozessor: 1 GHz CPU, RAM: 1 GB, Speicher: 40 GB</td>
+            
+        </tr>
+        <tr>
+            <td><b>Windows Vista Ultimate</b></td>
+            <td>30. Januar 2007</td>
+            <td>Vereint die Business- und Home-Version, Kann bewegte Desktop-Hintergründe verwenden,  Beliebige Sprachwechsel (35 Sprachen)</td>
+            <td>Prozessor: 1 GHz, RAM: 1 GB, Speicher: 40 GB</td>
+        </tr>
+        <tr>
+            <td><b>Windows 7 Starter</b></td>
+            <td>22. Oktober 2009</td>
+            <td>Speziell für Netbooks, Kein Aero-Glas & Design-Anpassung, Stark eingeschränkte Funktionen</td>
+            <td>Prozessor: 1 GHz CPU (32-Bit), RAM: 1 GB, Speicher: 16 GB</td>
+            
+        </tr>
+        <tr>
+            <td><b>Windows 7 Home Basic</b></td>
+            <td>22. Oktober 2009</td>
+            <td>Nur für Schwellenländer (Nicht in Deutschlan oder Westeuropa erhältlich), Eingeschränktes Aero-Design, Kein Media Center & DVD-Support, Mehr Leistung als die Starter-Version, Eingeschränkte Heimnetzgruppe</td>
+            <td>Prozessor: 1 GHz CPU, RAM: 1 GB (32-Bit)/2 GB (64-Bit), Speicher: 16 GB (32-Bit)/20 GB (64-Bit)</td>
+            
+        </tr>
+        <tr>
+            <td><b>Windows 7 Home Premium</b></td>
+            <td>22. Oktober 2009</td>
+            <td>Standard-Version für zu Hause,Schneller & stabiler als Vista, Volles Aero-Glas-Design, Neue Taskbar, Windows Media Center & DVD-Support, Volle Nutzung von Heimnetzgruppen & Multitouch</td>
+            <td>Prozessor: 1 GHz CPU, RAM: 1 GB (32-Bit)/2 GB (64-Bit), Speicher: 16 GB (32-Bit)/20 GB (64-Bit)</td>
+    
+        </tr>
+        <tr>
+            <td><b>Windows 7 Ultimate</b></td>
+            <td>22. Oktober 2009</td>
+            <td>Vereint die Home-Version und die Professional-Version, Windows-XP-Modus, Beliebige Sprachwechsel (35 Sprachen), Laufwerkverschlüsselung</td>
+            <td>Prozessor: 1 GHz, RAM: 1 GB (32-Bit)/2 GB (64-Bit), Speicher: 16 GB (32-Bit)/20 GB (64-Bit)</td>
+     
+        </tr>
+        <tr>
+            <td><b>Windows 8</b></td>
+            <td>26. Oktober 2012</td>
+            <td>Kachel-Oberfläche statt Startmenü, Windows Store & Apps, Deutlich scnellerer Start als bei Windows 7, Neuer Task-Manager & Explorer, Windows Defender, Kein Media Center mehr ab Werk (Kostenpflichtig nachrüstbar), Micosoft-Konto & Cloud-Sync</td>
+            <td>Prozessor: 1 GHz CPU, RAM: 1 GB (32-Bit)/2 GB (64-Bit), Speicher: 16 GB (32-Bit)/20 GB (64-Bit)</td>
+    
+        </tr>
+        <tr>
+            <td><b>Windows 8.1</b></td>
+            <td>17. Oktober 2013</td>
+            <td>Wieder mit Start-Button, Direktstart auf den Desktop, Bessere Maus- & Tastaturbedienung, Bessere Suche & Multitasking, Tiefe OneDrive-Integration & Internet Explorer 11</td>
+            <td>Prozessor: 1 GHz CPU (mit PAE, NX & SSE2), RAM: 1 GB (32-Bit)/2 GB (64-Bit), Speicher: 16 GB (32-Bit)/20 GB (64-Bit)</td>
+            
+        </tr>
+        <tr>
+            <td><b>Windows 10 Home</b></td>
+            <td>29. Juli 2015</td>
+            <td>Klassisches Startmenü ist zurück, Neuer Browser (Microsoft Edge), Sprachassistent, Mehrere Desktops, Windows Hello & Windows Defender(Anmeldung mit Gesichtserkenung, Fingerabdruck oder PIN), Kostenloses Upgrade & laufende Updates</td>
+            <td>Prozessor: 1 GHz CPU, RAM: 1 GB (32-Bit)/2 GB (64-Bit), Speicher: 32 GB</td>
+           
+        </tr>
+        <tr>
+            <td><b>Windows 11 Home</b></td>
+            <td>5. Oktober 2021</td>
+            <td>Zentrierte Taskleiste & neues Design, Snap Layouts & Tabs im Explorer, Integrierte Ki, Strenge Hardwere- & Konto-Pflicht, Besseres Gaming</td>
+            <td>Prozessor: 1 GHz Dual-Core CPU (64-Bit), RAM: 4 GB, Speicher: 64 GB</td>
+            
+        </tr>
+    </tbody>
+    </table>
+    </section>
+    </main>
+    <footer>
+        <p>Wenn du noch die Desktops sehen willst, drücke auf diesen <a href="https://www.gamestar.de/galerien/25_jahre_windows,92480.html">Link</a></p>
+    </footer>
+</body>
+</html>
+
